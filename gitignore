@@ -1,0 +1,14 @@
+# Credenciais (nunca versionar)
+secrets.h
+**/secrets.h
+.env
+
+# Dados volumosos regeneráveis pelos notebooks 07b, 10 e 15
+*.wav
+coleta_sim/**/*.npz
+coleta_sim_conf/**/*.npz
+
+# Ambiente
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
