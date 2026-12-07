@@ -1,0 +1,4 @@
+sessao,papel,janelas_audio,audio_descartadas,audio_nivel0,audio_nivel1,audio_nivel2,audio_nivel3,janelas_lstm,lstm_classe0,lstm_classe1,lstm_classe2,lstm_classe3,decisoes,decisao_Normal,decisao_Atenção,decisao_Crítico,decisao_Falha,referencia_termica
+SIM007,teste,22200,1440,15900,1620,1620,1620,2142,1603,351,107,81,1998,1151,431,188,228,True
+SIM008,teste,22200,1440,15900,1620,1620,1620,2142,1750,249,84,59,1998,1275,336,185,202,True
+SIM009,teste,22200,1440,15900,1620,1620,1620,2142,1660,304,101,77,1998,1199,380,204,215,True

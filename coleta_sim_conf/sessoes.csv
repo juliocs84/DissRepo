@@ -1,0 +1,4 @@
+sessao,tipo_sessao,papel,inicio_real,offset_termo_s,fundo_inicio,fundo_fim
+SIM007,eventos,teste,2026-01-15 08:00:00,0,2026-01-15 10:30:00,2026-01-15 14:10:00
+SIM008,eventos,teste,2026-01-16 08:00:00,0,2026-01-16 10:00:00,2026-01-16 14:10:00
+SIM009,eventos,teste,2026-01-17 08:00:00,0,2026-01-17 10:00:00,2026-01-17 14:10:00

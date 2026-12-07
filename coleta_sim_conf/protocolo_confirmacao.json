@@ -1,0 +1,46 @@
+{
+ "objetivo": "confirmação de H1 e H2 em sessões intocadas (Revisão Menor 1)",
+ "modelos": "v3 (notebook 11c)",
+ "hashes_modelos": {
+  "cnn_insitu.keras": "17a3e0ed113bae938422988ae4c0b9c28147e212cbc92dbfb37c7c8a5c7a1e3b",
+  "cnn_insitu_int8.tflite": "69004fdd1461672f6e625f6f01da2b7dc4097f6e6907cd010b0aeb81a77105bd",
+  "cnn_insitu_quantizacao.json": "98cfe8455c4c9b7954a88af9d746b4fb98ff6da2b31d6c2e6ca5adb39ee7e3dd",
+  "lstm_insitu.keras": "6c03d4b1846ac8cb8396af784294c7089b91c0bb7ff951fc58b3639d3aab59c8",
+  "fusao.json": "41e2cfad0f8c4f8f2f73726c2b73f5338bff03532665aa13fe2efff98a9099a2"
+ },
+ "sessoes": [
+  "SIM007",
+  "SIM008",
+  "SIM009"
+ ],
+ "semente_geracao": 2027,
+ "semente_planilha": 2027,
+ "gerador": "código do 07b sem alteração; partição de teste do MIMII e bloco de teste do Bristol",
+ "rotulacao": "código do notebook 10 sem alteração",
+ "avaliacao": "código do notebook 12 sem alteração (bootstrap 2000, semente 0)",
+ "criterios": {
+  "H1": "F1 macro do multimodal > melhor unimodal; IC 95% da diferença acima de zero",
+  "H2": "acurácia > 0,90; F1 macro >= 0,80; recall Falha >= 0,85"
+ },
+ "avaliacao_unica": true,
+ "registrado_em": "2026-11-27T20:29:43",
+ "avaliado_em": "2026-11-27T20:46:41",
+ "resultado": {
+  "H1_multimodal_f1": 0.9156605376227755,
+  "H1_melhor_unimodal": "Unimodal CNN",
+  "H1_melhor_unimodal_f1": 0.6791480931034843,
+  "H1_atende": true,
+  "H2_acuracia": 0.9285952619285953,
+  "H2_f1_macro": 0.9156605376227755,
+  "H2_recall_falha": 0.9596899224806201,
+  "H2_atende_metricas": true,
+  "auc_macro": 0.9842537763144463,
+  "sessoes_teste": [
+   "SIM007",
+   "SIM008",
+   "SIM009"
+  ],
+  "decisoes": 5994,
+  "eventos": 36
+ }
+}
