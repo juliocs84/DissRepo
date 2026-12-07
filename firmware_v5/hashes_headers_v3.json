@@ -1,0 +1,9 @@
+{
+ "modelo_cnn.h": "4fe51b2b8cceb6ed18cae6e16cd30cbfa09ed95475d8ee3f59e6ced7539ab572",
+ "pesos_lstm.h": "9400e4b755434df0f1f2860cd5f572f7985f0d4033b6e0816b80d303c318caa9",
+ "fusao.h": "de1b40f7836fe7b20b02cd0cbcfc2e5a116b77437a0954119a3d791cfcd5da98",
+ "ops_modelos.h": "9744339a633fd301e2740738b0b95fb831c6abca24e7129926a41eabf5f1ed48",
+ "parametros_modelos.h": "cc0df87923e143bb60dd86c1d3e751b0791eb218b2eae19b2fa8c5eea45de48d",
+ "tabelas_mel.h": "3f66b4afe051d16adaf3ba0463e61552c7a794c9764e613b7615eeafb5eb1b90",
+ "vetores_teste.h": "60ab15e133d40f4c1d4d9b2693038ec0b64dcaef20347aedee8373c2351aae8b"
+}
