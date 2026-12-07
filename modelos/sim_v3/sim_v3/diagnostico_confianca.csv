@@ -1,0 +1,4 @@
+entrada,conf_lstm,conf_cnn
+treino in-sample (v2),0.9988,0.7452
+treino out-of-fold (v3),0.9977,0.7232
+validação (ramos finais),0.9984,0.7361

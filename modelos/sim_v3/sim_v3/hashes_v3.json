@@ -1,0 +1,11 @@
+{
+ "busca_fusao_oof.csv": "5d239949480e2c2227274cc4baba57f2b1485d05bc12cf2e968332d21b509c66",
+ "cnn_insitu.keras": "17a3e0ed113bae938422988ae4c0b9c28147e212cbc92dbfb37c7c8a5c7a1e3b",
+ "cnn_insitu_int8.tflite": "69004fdd1461672f6e625f6f01da2b7dc4097f6e6907cd010b0aeb81a77105bd",
+ "cnn_insitu_quantizacao.json": "98cfe8455c4c9b7954a88af9d746b4fb98ff6da2b31d6c2e6ca5adb39ee7e3dd",
+ "comparacao_validacao_v2_v3.csv": "54f28f050892e0d3971f8a892de7874013470f323faac53ef38551dc687ce503",
+ "diagnostico_confianca.csv": "fdc597ffb5871425a5d9af6652c05314438ef2ae5d3066e95ef9f4886db73f42",
+ "fusao.json": "41e2cfad0f8c4f8f2f73726c2b73f5338bff03532665aa13fe2efff98a9099a2",
+ "fusao.keras": "e41e593ea2dbf7c75feb8e1794358ee32b568109559007130d8b7f1d733a5096",
+ "lstm_insitu.keras": "6c03d4b1846ac8cb8396af784294c7089b91c0bb7ff951fc58b3639d3aab59c8"
+}

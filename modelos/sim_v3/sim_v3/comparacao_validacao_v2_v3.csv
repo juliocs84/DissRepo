@@ -1,0 +1,4 @@
+modelo,acuracia,f1_macro,recall_Normal,recall_Atencao,recall_Critico,recall_Falha,ece,log_loss
+v2 — fusão com entradas in-sample,0.9464,0.9358,0.9943,0.762,0.9303,0.9904,0.0308,0.1931
+v3 — fusão com entradas out-of-fold,0.9364,0.9224,0.9895,0.7422,0.9104,0.9761,0.004,0.1912
+fusão por regra (Figura 5),0.8934,0.894,0.8802,0.8839,0.8905,0.9904,,
