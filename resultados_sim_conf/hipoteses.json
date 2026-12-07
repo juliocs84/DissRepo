@@ -1,0 +1,18 @@
+{
+ "H1_multimodal_f1": 0.9156605376227755,
+ "H1_melhor_unimodal": "Unimodal CNN",
+ "H1_melhor_unimodal_f1": 0.6791480931034843,
+ "H1_atende": true,
+ "H2_acuracia": 0.9285952619285953,
+ "H2_f1_macro": 0.9156605376227755,
+ "H2_recall_falha": 0.9596899224806201,
+ "H2_atende_metricas": true,
+ "auc_macro": 0.9842537763144463,
+ "sessoes_teste": [
+  "SIM007",
+  "SIM008",
+  "SIM009"
+ ],
+ "decisoes": 5994,
+ "eventos": 36
+}

@@ -1,0 +1,6 @@
+﻿Abordagem;Acurácia;F1 macro;Recall Normal;Recall Atenção;Recall Crítico;Recall Falha
+Multimodal (fusão treinada);0,929;0,916;0,976;0,776;0,901;0,960
+Multimodal (fusão por regra);0,879;0,881;0,860;0,889;0,879;0,967
+Unimodal LSTM;0,784;0,605;0,992;0,674;0,277;0,268
+Unimodal CNN;0,729;0,679;0,867;0,360;0,633;0,693
+Regra de limiar térmico;0,756;0,560;0,986;0,565;0,208;0,298

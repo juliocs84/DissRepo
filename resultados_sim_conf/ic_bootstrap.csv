@@ -1,0 +1,4 @@
+comparacao,diferenca_f1_macro,ic95_inf,ic95_sup
+Multimodal (fusão treinada) − Unimodal CNN,0.2365124445192912,0.17044394360993267,0.32439657568208236
+Multimodal (fusão treinada) − Regra de limiar térmico,0.35548269167893753,0.28713790168896025,0.42052403156770735
+Multimodal (fusão treinada) − Multimodal (fusão por regra),0.03429359156218448,0.010373391588629002,0.058965327396029395
